@@ -1,0 +1,145 @@
+<!doctype html>
+<!-- (c) 2026 Asari / Hala. All rights reserved. Copying, cloning or re-creating this site is not permitted. See LICENSE.txt -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عصاري | مركز الفاكهة الطبيعية</title>
+<meta name="claude:search" content="موقع عرض منتج لمركز الفاكهة عصاري: قنينة ثلاثية الأبعاد تدور مع السكرول، تسع نكهات، مشهد صب بالكوب، وسلة. منه تنتقل لقسم هلا للمطارات والأكواب وصانعة المي الغازي. Arabic RTL product site, juice syrup landing page, 3D bottle, scroll animation.">
+<meta name="description" content="عصاري: مركز فاكهة بتسع نكهات. القنينة الوحدة 500 مل وتكفي لحد 12 لتر.">
+<link rel="icon" href="img/raspberry.webp">
+<script>(function(d){d.classList.add('motion');try{if(sessionStorage.getItem('asari-go')==='asari')d.classList.add('enter');sessionStorage.removeItem('asari-go')}catch(e){}})(document.documentElement)</script>
+<link rel="stylesheet" href="a.css">
+<meta name="copyright" content="(c) 2026 Asari / Hala. All rights reserved. Copying, cloning or re-creating this site is not permitted. See LICENSE.txt">
+<meta name="robots" content="noai, noimageai">
+</head>
+<body>
+<a class="skip" href="#products">روح للنكهات</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="40 55 1370 565"><path id="logoPath" fill="currentColor" fill-rule="evenodd"/></symbol>
+<symbol id="halaLogo" viewBox="30 30 1660 880"><path id="halaPath" fill="currentColor" fill-rule="evenodd"/></symbol>
+</defs></svg>
+<div class="curtain" id="curtainIn" data-to="asari"><svg aria-hidden="true"><use href="#logo"/></svg></div>
+<nav class="nav" aria-label="القائمة الرئيسية">
+<div class="nav-side"><a href="#products">النكهات</a><a href="#how">التحضير</a></div>
+<div class="switch" role="group" aria-label="بدّل بين عصاري وهلا">
+<a class="nav-logo on" href="#hero" aria-current="page" aria-label="عصاري"><svg><use href="#logo"/></svg></a>
+<a class="nav-logo" href="hala.html" data-go="hala" aria-label="هلا، المطارات وباقي المنتجات"><svg><use href="#halaLogo"/></svg></a>
+</div>
+<div class="nav-side end"><a href="#faq" class="wide">الأسئلة</a><button type="button" data-open-cart>السلة (<span data-count>0</span>)</button></div>
+</nav>
+<canvas id="stage" aria-hidden="true"></canvas>
+<main>
+<section class="hero" id="hero">
+<div class="drift" id="heroFruit" aria-hidden="true"></div>
+<h1><span class="ln"><i>صُبّ واخلط.</i></span><span class="ln"><i>وانتعش.</i></span></h1>
+<div class="hero-box">
+<div class="buy">
+<img src="img/all.webp" alt="قناني عصاري التسع">
+<div><b>تسع نكهات</b><span>500 مل</span><b>12,000 د.ع</b><a href="#products">اختار نكهتك</a></div>
+</div>
+<p>القنينة الوحدة تكفي لحد 12 لتر، ويا المي العادي أو الغازي.</p>
+</div>
+</section>
+<section class="flavor" id="flavor" aria-live="polite">
+<div class="flavor-bg" id="bgA"></div><div class="flavor-bg" id="bgB"></div>
+<div class="drift" id="flavorFruit" aria-hidden="true"></div>
+<img id="fallback" alt="" hidden>
+<h2 id="fName"><span class="ln"><i></i></span></h2>
+<div class="buy flavor-buy">
+<img id="fThumb" alt="">
+<div><b id="fBuyName"></b><span>500 مل</span><b>12,000 د.ع</b><button type="button" id="fAdd">أضف للسلة</button></div>
+</div>
+<div class="facts">
+<p class="lead" id="fDesc"></p>
+<p><b id="fPct"></b> فاكهة طبيعية</p>
+<p><b>12 لتر</b> من القنينة الوحدة</p>
+<p><b>75%</b> فركتوز أقل</p>
+</div>
+<div class="picker" id="picker" role="group" aria-label="اختار النكهة"></div>
+</section>
+<section class="products" id="products">
+<header><p>9 نكهات</p><h2>رف كامل من الفاكهة، وكل قنينة إلها مزاجها.</h2></header>
+<div class="rail" id="rail" tabindex="0" aria-label="كل النكهات"></div>
+<div class="rail-nav"><span class="track" aria-hidden="true"><i id="railBar"></i></span><button type="button" id="prev" aria-label="السابق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" id="next" aria-label="التالي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button></div>
+</section>
+<div class="pour-track" id="pourTrack">
+<section class="pour" id="pour">
+<div class="pour-title"><h2>فاكهة حقيقية. طعم حقيقي.</h2><a class="btn" href="#products">اختار نكهتك</a></div>
+<div class="pour-slot" id="pourSlot"></div>
+<svg class="pour-art" viewBox="0 0 700 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<clipPath id="glassClip"><path d="M172 480 200 912H500L528 480Z"/></clipPath>
+<clipPath id="noCap"><rect x="-10" y="262" width="420" height="900"/></clipPath>
+<linearGradient id="neck" x1="0" x2="1"><stop offset="0" stop-color="#9aa3ab"/><stop offset=".3" stop-color="#f4f7f9"/><stop offset=".7" stop-color="#cfd6db"/><stop offset="1" stop-color="#808a92"/></linearGradient>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".12" stop-color="#fff" stop-opacity=".12"/><stop offset=".85" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".4"/></linearGradient>
+</defs>
+<path d="M172 480 200 912H500L528 480Z" fill="#fff" opacity=".12"/>
+<path id="stream" class="juice"/>
+<g clip-path="url(#glassClip)">
+<path id="liqBack" class="juice" opacity=".65"/><path id="liq" class="juice"/>
+<g id="bubbles" fill="#fff" opacity=".45"></g>
+<g id="ice"><image href="img/fruit/ice.webp" width="105" height="105" x="0"/><image href="img/fruit/ice.webp" width="88" height="88" x="135" y="12"/></g>
+</g>
+<path d="M172 480 200 912H500L528 480Z" fill="url(#gl)"/><ellipse cx="350" cy="480" rx="178" ry="26" fill="none" stroke="#fff" stroke-width="5" opacity=".85"/>
+<g id="pourBottle">
+<g transform="translate(-181 -262)"><path d="M126 222h110v60H126z" fill="url(#neck)"/><rect x="116" y="206" width="130" height="24" rx="10" fill="url(#neck)"/><image id="pourImg" width="361" height="1100" clip-path="url(#noCap)"/></g>
+</g>
+</svg>
+<ul>
+<li><h3>60% فاكهة</h3><p>تركيز الفاكهة الطبيعية بالمركز. الكولا بيها 50%.</p></li>
+<li><h3>سكر أقل</h3><p>سكر فركتوز أقل بنسبة 75%.</p></li>
+<li><h3>عادي أو غازي</h3><p>يشتغل ويا المي العادي وويا المي الغازي.</p></li>
+<li><h3>التركيز بيدك</h3><p>إنت تتحكم بالكمية، خفيف لو قوي.</p></li>
+</ul>
+</section>
+</div>
+<section class="litres" id="how">
+<h2 class="huge" aria-label="قنينة وحدة، 12 لتر"><span class="ln"><i>قنينة</i></span><span class="ln"><i>وحدة</i></span><span class="ln"><i><span id="lit">12</span> لتر</i></span></h2>
+<div class="how">
+<img src="img/all.webp" alt="قناني عصاري التسع مصفوفة سوا" loading="lazy">
+<h2>شلون تحضره؟</h2>
+<ol>
+<li><h3>اختار المي</h3><p>مي بارد عادي، أو غازي إذا تريد فقاعات.</p></li>
+<li><h3>ضيف المركز</h3><p>صب الكمية المحددة على القنينة، وعدلها على ذوقك.</p></li>
+<li><h3>اخلط وقدّم</h3><p>حركه زين وصار جاهز.</p></li>
+</ol>
+</div>
+</section>
+<section class="faq" id="faq">
+<header><h2>أجوبة سريعة</h2><a class="btn" href="https://www.hala.eco/" target="_blank" rel="noopener">متجر هلا</a></header>
+<div>
+<details><summary>شنو هو عصاري؟</summary><p>مركز فاكهة تحضر بيه مشروبات الفواكه بالبيت. تخلطه ويا المي ويصير جاهز.</p></details>
+<details><summary>شكد يكفي؟</summary><p>القنينة حجمها 500 مل، وتكفي لتحضير لحد 12 لتر من المشروب.</p></details>
+<details><summary>أكدر أستخدمه ويا المي الغازي؟</summary><p>إي، يناسب المي الغازي والمي العادي.</p></details>
+<details><summary>شكد بيه فاكهة؟</summary><p>60% فاكهة طبيعية، والكولا 50% حسب المكتوب على القنينة.</p></details>
+<details><summary>شنو عن السكر؟</summary><p>سكر الفركتوز بيه أقل بنسبة 75%.</p></details>
+<details><summary>وين ينصنع؟</summary><p>مصنّع في أوروبا.</p></details>
+<details><summary>شنو النكهات الموجودة؟</summary><p>الليمون، الكولا، الإسكنجبيل، الكشمش الأسود، المانجو، الكرز، العنب، توت العليق، والخوخ.</p></details>
+</div>
+</section>
+<section class="sub" id="subscribe">
+<h2>خليك أول من يذوق</h2><p>أخبار النكهات الجديدة</p>
+<form id="subForm" novalidate><label class="sr" for="email">بريدك الإلكتروني</label><input id="email" type="email" autocomplete="email" placeholder="بريدك الإلكتروني"><button class="btn">اشترك</button></form>
+<p class="msg" id="subMsg" role="status"></p>
+</section>
+</main>
+<footer>
+<div class="cols">
+<div><h3>المتجر</h3><a href="#products">كل النكهات</a><button type="button" data-open-cart>السلة</button></div>
+<div><h3>المساعدة</h3><a href="#how">التحضير</a><a href="#faq">الأسئلة</a></div>
+<div><h3>هلا</h3><a href="hala.html" data-go="hala">المطارات وباقي المنتجات</a><a href="https://www.hala.eco/" target="_blank" rel="noopener">hala.eco ↗</a></div>
+</div>
+<div class="mark" id="mark" role="img" aria-label="عصاري"></div>
+<small>© 2026 عصاري <button type="button" id="motionBtn"></button></small>
+<small class="credits">صور من Wikimedia Commons، معدّلة بقص الخلفية ومنشورة بنفس رخصها. <a href="https://commons.wikimedia.org/wiki/File:Himbeeren_gro%C3%9F.jpg" target="_blank" rel="noopener">توت العليق</a>: Thomas Anschütz، <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener" dir="ltr">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Cherry_Stella444_edit.jpg" target="_blank" rel="noopener">الكرز</a>: Benjamint444, Fir0002، <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener" dir="ltr">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Mango_on_a_white_background.png" target="_blank" rel="noopener">المانجو</a>: Ninjatacoshell، <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener" dir="ltr">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Ribes_nigrum_Finland.jpg" target="_blank" rel="noopener">الكشمش</a>: Tiia Monto، <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" dir="ltr">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Sambucus_nigra_flowers_A.jpg" target="_blank" rel="noopener">زهر البيلسان</a>: Wouter Hagens، <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener" dir="ltr">CC BY-SA 3.0</a></small>
+</footer>
+<button class="lucky" id="lucky" type="button"><span>محتار؟ جرب حظك</span><img src="img/lemon.webp" alt=""></button>
+<dialog id="cart" aria-labelledby="cartT">
+<div class="cart-head"><h2 id="cartT">سلتك</h2><button type="button" id="closeCart">سد</button></div>
+<ul id="cartList"></ul>
+<div class="cart-foot"><p><span>المجموع</span><b id="cartTotal"></b></p><a class="btn" href="https://www.hala.eco/product/cmt01cecs004e0i7ny6svntve" target="_blank" rel="noopener">كمل الطلب من متجر هلا</a></div>
+</dialog>
+<script src="three.min.js"></script><script src="a.js"></script>
+</body>
+</html>

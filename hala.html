@@ -1,0 +1,126 @@
+<!doctype html>
+<!-- (c) 2026 Asari / Hala. All rights reserved. Copying, cloning or re-creating this site is not permitted. See LICENSE.txt -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>هلا | مطارات وأكواب وصانعة مي غازي</title>
+<meta name="claude:search" content="قسم منتجات هلا: مطارة ثلاثية الأبعاد تختار لونها وحجمها، مشهد تفكيك مع السكرول، وكروت المنتجات بالأسعار وسلة مشتركة. Arabic RTL store page, water bottle configurator, exploded view.">
+<meta name="description" content="مطارات هلا بثلاث أحجام وأكثر من 15 لون، ويا الترمز والأكواب وصانعة المياه الغازية والاكسسوارات.">
+<link rel="icon" href="img/hala/b750-7.webp">
+<script>(function(d){d.classList.add('motion');try{if(sessionStorage.getItem('asari-go')==='hala')d.classList.add('enter');sessionStorage.removeItem('asari-go')}catch(e){}})(document.documentElement)</script>
+<link rel="stylesheet" href="h.css">
+<meta name="copyright" content="(c) 2026 Asari / Hala. All rights reserved. Copying, cloning or re-creating this site is not permitted. See LICENSE.txt">
+<meta name="robots" content="noai, noimageai">
+</head>
+<body class="hala">
+<a class="skip" href="#products">روح للمنتجات</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="40 55 1370 565"><path id="logoPath" fill="currentColor" fill-rule="evenodd"/></symbol>
+<symbol id="halaLogo" viewBox="30 30 1660 880"><path id="halaPath" fill="currentColor" fill-rule="evenodd"/></symbol>
+</defs></svg>
+<div class="curtain" id="curtainIn" data-to="hala"><svg aria-hidden="true"><use href="#halaLogo"/></svg></div>
+<nav class="nav" aria-label="القائمة الرئيسية">
+<div class="nav-side"><a href="#products">المنتجات</a><a href="#soda" class="wide">المي الغازي</a></div>
+<div class="switch" role="group" aria-label="بدّل بين عصاري وهلا">
+<a class="nav-logo" href="index.html" data-go="asari" aria-label="عصاري"><svg><use href="#logo"/></svg></a>
+<a class="nav-logo on" href="#hero" aria-current="page" aria-label="هلا، المطارات وباقي المنتجات"><svg><use href="#halaLogo"/></svg></a>
+</div>
+<div class="nav-side end"><a href="#faq" class="wide">الأسئلة</a><button type="button" data-open-cart>السلة (<span data-count>0</span>)</button></div>
+</nav>
+<canvas id="stage" aria-hidden="true"></canvas>
+<main>
+<section class="hero" id="hero">
+<div class="drift" id="heroBits" aria-hidden="true"></div>
+<h1><span class="ln"><i>مي بارد.</i></span><span class="ln"><i>24 ساعة.</i></span></h1>
+<div class="hero-box">
+<div class="buy">
+<img src="img/hala/group.webp" alt="مطارات هلا بكل ألوانها">
+<div><b>مطارات هلا</b><span>3 أحجام</span><b>من 18,000 د.ع</b><a href="#flavor">اختار لونك</a></div>
+</div>
+<p>ستانلس ستيل مزدوج بعزل فراغي، وضمان سنة كاملة.</p>
+</div>
+</section>
+<section class="flavor" id="flavor" aria-live="polite">
+<div class="flavor-bg" id="bgA"></div><div class="flavor-bg" id="bgB"></div>
+<div class="drift" id="colorBits" aria-hidden="true"></div>
+<img id="fallback" alt="" hidden>
+<h2 id="fName"><span class="ln"><i></i></span></h2>
+<div class="buy flavor-buy">
+<img id="fThumb" alt="">
+<div><b id="fBuyName"></b><span id="fSize"></span><b id="fPrice"></b><button type="button" id="fAdd">أضف للسلة</button></div>
+</div>
+<div class="facts">
+<div class="sizes" id="sizes" role="group" aria-label="اختار الحجم"></div>
+<p><b>24 ساعة</b> برودة</p>
+<p><b>304</b> ستانلس مزدوج</p>
+<p><b>سنة</b> ضمان كامل</p>
+</div>
+<div class="picker dots" id="picker" role="group" aria-label="اختار اللون"></div>
+</section>
+<section class="products" id="products">
+<header><p id="count"></p><h2>واحد للدوام، واحد للنادي، وواحد للچاي.</h2></header>
+<div class="grid" id="grid"></div>
+</section>
+<div class="pour-track boom-track" id="boomTrack">
+<section class="pour boom" id="boom">
+<div class="pour-title"><h2>كل قطعة إلها شغل.</h2><a class="btn" href="#parts">شوف القطع</a></div>
+<ul>
+<li><h3>غطا بفتحتين</h3><p>وحدة للشرب، ووحدة للثلج والتعبئة. وينباع لوحده بـ4,500 د.ع.</p></li>
+<li><h3>قاعدة تتبدل</h3><p>غيّر لونها أو بدّلها وقت ما تحتاج، بـ3,000 د.ع.</p></li>
+<li><h3>جدارين ستيل</h3><p>ستانلس 304 مزدوج، وبيناتهم عزل فراغي.</p></li>
+<li><h3>بارد لحد 24 ساعة</h3><p>الحر يبقى برا، والثلج يبقى جوه.</p></li>
+</ul>
+</section>
+</div>
+<section class="products parts" id="parts">
+<header><p>اكسسوارات</p><h2>بدّل اللون بدون ما تبدّل المطارة.</h2></header>
+<div class="rail" id="rail" tabindex="0" aria-label="الاكسسوارات"></div>
+<div class="rail-nav"><span class="track" aria-hidden="true"><i id="railBar"></i></span><button type="button" id="prev" aria-label="السابق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" id="next" aria-label="التالي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button></div>
+</section>
+<section class="litres" id="soda">
+<h2 class="huge" aria-label="قنينة غاز وحدة، 60 لتر"><span class="ln"><i>قنينة غاز</i></span><span class="ln"><i>وحدة</i></span><span class="ln"><i><span id="lit" data-to="60">60</span> لتر</i></span></h2>
+<div class="how">
+<img src="img/hala/soda-group.webp" alt="صانعة المياه الغازية من هلا بأربع ألوان" loading="lazy">
+<h2>مي غازي بدون كهرباء</h2>
+<ol>
+<li><h3>عبّي القنينة</h3><p>مي عادي، وإذا بارد أحسن.</p></li>
+<li><h3>اكبس الزر</h3><p>الغاز ينزل بالمي ويصير صودا.</p></li>
+<li><h3>ضيف نكهة</h3><p>كمّلها ويا <a href="index.html" data-go="asari">مركز عصاري</a>، بتسع نكهات.</p></li>
+</ol>
+</div>
+</section>
+<section class="products soda-shop">
+<header><p>صانعة المي الغازي</p><h2>الجهاز، والغاز، وخدمة التبديل.</h2></header>
+<div class="grid five" id="gridSoda"></div>
+</section>
+<section class="faq" id="faq">
+<header><h2>أجوبة سريعة</h2><a class="btn" href="https://www.hala.eco/" target="_blank" rel="noopener">متجر هلا</a></header>
+<div>
+<details><summary>شكد تبقى المطارة باردة؟</summary><p>لحد 24 ساعة، بفضل الستانلس المزدوج والعزل الفراغي.</p></details>
+<details><summary>شنو الفرق بين الترمز والمطارة؟</summary><p>المطارة للبارد. الترمز للحار، ويحافظ على السخونة لحد 10 ساعات.</p></details>
+<details><summary>المحبوب والمك يحافظون على الحار؟</summary><p>المحبوب لحد 6 ساعات والمك لحد 3 ساعات. الاثنين رفيق يومي، مو ترمز.</p></details>
+<details><summary>أكدر أبدل قطعة وحدة؟</summary><p>إي، الأغطية والقواعد تنباع لوحدها، وبألوان مختلفة.</p></details>
+<details><summary>صانعة المي الغازي تحتاج كهرباء؟</summary><p>لا، ولا بطارية. تجي وياها قنينة غاز معبّاية وجاهزة.</p></details>
+<details><summary>إذا خلص الغاز؟</summary><p>خدمة التبديل بـ8,000 د.ع. نستلم الأسطوانة الفارغة ونسلمك وحدة معبّاية تكفي لحد 60 لتر.</p></details>
+<details><summary>أكو ضمان؟</summary><p>سنة كاملة ضد أي خلل مصنعي على المطارات والترمز والمك والمحبوب.</p></details>
+</div>
+</section>
+</main>
+<footer>
+<div class="cols">
+<div><h3>المتجر</h3><a href="#products">كل المنتجات</a><a href="#parts">الاكسسوارات</a><button type="button" data-open-cart>السلة</button></div>
+<div><h3>المساعدة</h3><a href="#soda">المي الغازي</a><a href="#faq">الأسئلة</a></div>
+<div><h3>عصاري</h3><a href="index.html" data-go="asari">مركز الفاكهة</a><a href="https://www.hala.eco/" target="_blank" rel="noopener">hala.eco ↗</a></div>
+</div>
+<div class="mark" id="mark" role="img" aria-label="هلا"></div>
+<small>© 2026 هلا، صناعات صديقة للبيئة <button type="button" id="motionBtn"></button></small>
+</footer>
+<dialog id="cart" aria-labelledby="cartT">
+<div class="cart-head"><h2 id="cartT">سلتك</h2><button type="button" id="closeCart">سد</button></div>
+<ul id="cartList"></ul>
+<div class="cart-foot"><p><span>المجموع</span><b id="cartTotal"></b></p><a class="btn" href="https://www.hala.eco/" target="_blank" rel="noopener">كمل الطلب من متجر هلا</a></div>
+</dialog>
+<script src="three.min.js"></script><script src="h.js"></script>
+</body>
+</html>
