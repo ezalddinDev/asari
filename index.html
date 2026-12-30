@@ -4,138 +4,140 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>عصاري | مركز الفاكهة الطبيعية</title>
-<meta name="claude:search" content="موقع عرض منتج لمركز الفاكهة عصاري: قنينة ثلاثية الأبعاد تدور مع السكرول، تسع نكهات، مشهد صب بالكوب، وسلة. منه تنتقل لقسم هلا للمطارات والأكواب وصانعة المي الغازي. Arabic RTL product site, juice syrup landing page, 3D bottle, scroll animation.">
-<meta name="description" content="عصاري: مركز فاكهة بتسع نكهات. القنينة الوحدة 500 مل وتكفي لحد 12 لتر.">
-<meta property="og:type" content="website"><meta property="og:locale" content="ar_IQ"><meta property="og:title" content="عصاري | مركز الفاكهة الطبيعية"><meta property="og:description" content="مركز فاكهة بتسع نكهات. القنينة الوحدة 500 مل وتكفي لحد 12 لتر."><meta property="og:url" content="https://ezalddindev.github.io/asari/"><meta property="og:image" content="https://ezalddindev.github.io/asari/img/share-asari.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/s/raspberry.webp">
-<script>(function(d){d.classList.add('motion');try{if(sessionStorage.getItem('asari-go')==='asari')d.classList.add('enter');sessionStorage.removeItem('asari-go')}catch(e){}})(document.documentElement)</script>
-<link rel="stylesheet" href="a.css?v=e668bca6">
+<title>هلا | مطارات وأكواب وصانعة مي غازي</title>
+<meta name="claude:search" content="قسم منتجات هلا: مطارة ثلاثية الأبعاد تختار لونها وحجمها، مشهد تفكيك مع السكرول، وكروت المنتجات بالأسعار وسلة مشتركة. Arabic RTL store page, water bottle configurator, exploded view.">
+<meta name="description" content="مطارات هلا بثلاث أحجام وأكثر من 15 لون، ويا الترمز والأكواب وصانعة المياه الغازية والاكسسوارات.">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_IQ"><meta property="og:title" content="هلا | مطارات وأكواب وصانعة مي غازي"><meta property="og:description" content="مطارات بثلاث أحجام وأكثر من 15 لون، ويا الترمز والأكواب وصانعة المياه الغازية."><meta property="og:url" content="https://ezalddindev.github.io/asari/"><meta property="og:image" content="https://ezalddindev.github.io/asari/img/share-hala.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/hala/b500-6.webp">
+<script>(function(d){d.classList.add('motion');try{if(sessionStorage.getItem('asari-go')==='hala')d.classList.add('enter');sessionStorage.removeItem('asari-go')}catch(e){}})(document.documentElement)</script>
+<link rel="stylesheet" href="h.css?v=bee7cc21">
 <meta name="copyright" content="(c) 2026 Asari / Hala. All rights reserved. Copying, cloning or re-creating this site is not permitted. See LICENSE.txt">
 <meta name="robots" content="noai, noimageai">
 </head>
-<body>
-<a class="skip" href="#products">روح للنكهات</a>
+<body class="hala">
+<a class="skip" href="#products">روح للمنتجات</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="logo" viewBox="40 55 1370 565"><path id="logoPath" fill="currentColor" fill-rule="evenodd"/></symbol>
 <symbol id="halaLogo" viewBox="30 30 1660 880"><path id="halaPath" fill="currentColor" fill-rule="evenodd"/></symbol>
 </defs></svg>
-<div class="curtain" id="curtainIn" data-to="asari"><svg aria-hidden="true"><use href="#logo"/></svg></div>
+<div class="curtain" id="curtainIn" data-to="hala"><svg aria-hidden="true"><use href="#halaLogo"/></svg></div>
 <nav class="nav" aria-label="القائمة الرئيسية">
-<div class="nav-side"><a href="#products">النكهات</a><a href="#how">التحضير</a></div>
-<div class="switch" role="group" aria-label="بدّل بين عصاري وهلا">
-<a class="nav-logo on" href="#hero" aria-current="page" aria-label="عصاري"><svg><use href="#logo"/></svg></a>
-<a class="nav-logo" href="hala.html" data-go="hala" aria-label="هلا، المطارات وباقي المنتجات"><svg><use href="#halaLogo"/></svg></a>
+<div class="nav-side"><a href="#products">المنتجات</a><a href="#soda" class="wide">المي الغازي</a></div>
+<div class="switch" role="group" aria-label="بدّل بين هلا وعصاري">
+<a class="nav-logo on" href="#hero" aria-current="page" aria-label="هلا، المطارات وباقي المنتجات"><svg><use href="#halaLogo"/></svg></a>
+<a class="nav-logo" href="asari.html" data-go="asari" aria-label="عصاري"><svg><use href="#logo"/></svg></a>
 </div>
 <div class="nav-side end"><a href="#faq" class="wide">الأسئلة</a><button type="button" data-open-cart>السلة (<span data-count>0</span>)</button></div>
 </nav>
 <canvas id="stage" aria-hidden="true"></canvas>
 <main>
 <section class="hero" id="hero">
-<div class="drift" id="heroFruit" aria-hidden="true"></div>
-<h1><span class="ln"><i>صُبّ واخلط.</i></span><span class="ln"><i>وانتعش.</i></span></h1>
+<div class="drift" id="heroBits" aria-hidden="true"></div>
+<h1><span class="ln"><i>مي بارد.</i></span><span class="ln"><i>24 ساعة.</i></span></h1>
 <div class="hero-box">
 <div class="buy">
-<img src="img/s/all.webp" alt="قناني عصاري التسع">
-<div><b>تسع نكهات</b><span>500 مل</span><b>12,000 د.ع</b><a href="#flavor">اختار نكهتك</a></div>
+<img src="img/s/group.webp" alt="مطارات هلا بكل ألوانها">
+<div><b>مطارات هلا</b><span>3 أحجام</span><b>من 18,000 د.ع</b><a href="#flavor">اختار لونك</a></div>
 </div>
-<p>القنينة الوحدة تكفي لحد 12 لتر، ويا المي العادي أو الغازي.</p>
+<p>ستانلس ستيل مزدوج بعزل فراغي، وضمان سنة كاملة.</p>
 </div>
 </section>
 <section class="flavor" id="flavor" aria-live="polite">
 <div class="flavor-bg" id="bgA"></div><div class="flavor-bg" id="bgB"></div>
-<div class="drift" id="flavorFruit" aria-hidden="true"></div>
+<div class="drift" id="colorBits" aria-hidden="true"></div>
 <img id="fallback" alt="" hidden>
 <h2 id="fName"><span class="ln"><i></i></span></h2>
 <div class="buy flavor-buy">
 <img id="fThumb" alt="">
-<div><b id="fBuyName"></b><span>500 مل</span><b>12,000 د.ع</b><button type="button" id="fAdd">أضف للسلة</button></div>
+<div><b id="fBuyName"></b><span id="fSize"></span><b id="fPrice"></b><button type="button" id="fAdd">أضف للسلة</button></div>
 </div>
 <div class="facts">
-<p class="lead" id="fDesc"></p>
-<p class="turnhint">لفّ القنينة بإيدك واقرا كل جهاتها</p>
-<p><b id="fPct"></b> فاكهة طبيعية</p>
-<p><b>12 لتر</b> من القنينة الوحدة</p>
-<p><b>75%</b> فركتوز أقل</p>
+<div class="sizes" id="sizes" role="group" aria-label="اختار الحجم"></div>
+<p><b>24 ساعة</b> برودة</p>
+<p><b>316</b> ستانلس مزدوج</p>
+<p><b>سنة</b> ضمان كامل</p>
 </div>
-<div class="picker" id="picker" role="group" aria-label="اختار النكهة"></div>
+<div class="picker dots" id="picker" role="group" aria-label="اختار اللون"></div>
 </section>
 <section class="products" id="products">
-<header><p>9 نكهات</p><h2 data-hl="مزاجها">رف كامل من الفاكهة، وكل قنينة إلها مزاجها.</h2></header>
-<div class="rail" id="rail" tabindex="0" aria-label="كل النكهات"></div>
-<div class="rail-nav"><span class="track" aria-hidden="true"><i id="railBar"></i></span><button type="button" id="prev" aria-label="السابق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" id="next" aria-label="التالي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button></div>
+<header><p id="count"></p><h2 data-hl="للچاي">واحد للدوام، واحد للنادي، وواحد للچاي.</h2></header>
+<div class="grid" id="grid"></div>
 </section>
-<div class="pour-track" id="pourTrack">
-<section class="pour" id="pour">
-<div class="pour-title"><h2>فاكهة حقيقية. طعم حقيقي.</h2><a class="btn" href="#products">اختار نكهتك</a></div>
-<div class="pour-slot" id="pourSlot"></div>
-<svg class="pour-art" viewBox="0 0 700 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs>
-<clipPath id="glassClip"><path d="M172 480 200 912H500L528 480Z"/></clipPath>
-<clipPath id="noCap"><rect x="-10" y="262" width="420" height="900"/></clipPath>
-<linearGradient id="neck" x1="0" x2="1"><stop offset="0" stop-color="#9aa3ab"/><stop offset=".3" stop-color="#f4f7f9"/><stop offset=".7" stop-color="#cfd6db"/><stop offset="1" stop-color="#808a92"/></linearGradient>
-<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".12" stop-color="#fff" stop-opacity=".12"/><stop offset=".85" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".4"/></linearGradient>
-</defs>
-<path d="M172 480 200 912H500L528 480Z" fill="#fff" opacity=".12"/>
-<path id="stream" class="juice"/>
-<g clip-path="url(#glassClip)">
-<path id="liqBack" class="juice" opacity=".65"/><path id="liq" class="juice"/>
-<g id="bubbles" fill="#fff" opacity=".45"></g>
-<g id="ice"><image href="img/fruit/s/ice.webp" width="105" height="105" x="0"/><image href="img/fruit/s/ice.webp" width="88" height="88" x="135" y="12"/></g>
-</g>
-<path d="M172 480 200 912H500L528 480Z" fill="url(#gl)"/><ellipse cx="350" cy="480" rx="178" ry="26" fill="none" stroke="#fff" stroke-width="5" opacity=".85"/>
-<g id="pourBottle">
-<g transform="translate(-181 -262)"><path d="M126 222h110v60H126z" fill="url(#neck)"/><rect x="116" y="206" width="130" height="24" rx="10" fill="url(#neck)"/><image id="pourImg" width="361" height="1100" clip-path="url(#noCap)"/></g>
-</g>
-</svg>
+<div class="pour-track boom-track" id="boomTrack">
+<section class="pour boom" id="boom">
+<div class="pour-title"><h2>كل قطعة إلها شغل.</h2><a class="btn" href="#parts">شوف القطع</a></div>
 <ul>
-<li><h3>60% فاكهة</h3><p>تركيز الفاكهة الطبيعية بالمركز. الكولا بيها 50%.</p></li>
-<li><h3>سكر أقل</h3><p>سكر فركتوز أقل بنسبة 75%.</p></li>
-<li><h3>عادي أو غازي</h3><p>يشتغل ويا المي العادي وويا المي الغازي.</p></li>
-<li><h3>التركيز بيدك</h3><p>إنت تتحكم بالكمية، خفيف لو قوي.</p></li>
+<li><h3>غطا بفتحتين</h3><p>وحدة للشرب، ووحدة للثلج والتعبئة. وينباع لوحده بـ4,500 د.ع.</p></li>
+<li><h3>قاعدة تتبدل</h3><p>غيّر لونها أو بدّلها وقت ما تحتاج، بـ3,000 د.ع.</p></li>
+<li><h3>جدارين ستيل</h3><p>ستانلس 316 مزدوج، وبيناتهم عزل فراغي.</p></li>
+<li><h3>بارد لحد 24 ساعة</h3><p>الحر يبقى برا، والثلج يبقى جوه.</p></li>
 </ul>
 </section>
 </div>
-<section class="litres" id="how">
-<h2 class="huge" aria-label="قنينة وحدة، 12 لتر"><span class="ln"><i>قنينة</i></span><span class="ln"><i>وحدة</i></span><span class="ln"><i><span id="lit">12</span> لتر</i></span></h2>
+<section class="products parts" id="parts">
+<header><p>اكسسوارات</p><h2 data-hl="اللون">بدّل اللون بدون ما تبدّل المطارة.</h2></header>
+<div class="rail" id="rail" tabindex="0" aria-label="الاكسسوارات"></div>
+<div class="rail-nav"><span class="track" aria-hidden="true"><i id="railBar"></i></span><button type="button" id="prev" aria-label="السابق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" id="next" aria-label="التالي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button></div>
+</section>
+<section class="litres" id="soda">
+<img class="gas-big" id="gasBig" src="img/hala/gas-full.webp" alt="قنينة غاز هلا الجديدة، سعة 425 غرام" width="323" height="2000" loading="lazy" decoding="async">
+<h2 class="huge" aria-label="قنينة غاز وحدة، 60 لتر"><span class="ln"><i>قنينة غاز</i></span><span class="ln"><i>وحدة</i></span><span class="ln"><i><span id="lit" data-to="60">60</span> لتر</i></span></h2>
 <div class="how">
-<img src="img/all.webp" srcset="img/all-1100.webp 1100w,img/all.webp 1800w,img/all-3600.webp 3600w" sizes="(max-width:820px) 175vw,max(190vh,120vw)" width="1800" height="1080" alt="قناني عصاري التسع مصفوفة سوا" loading="lazy" decoding="async">
-<h2 data-hl="تحضره">شلون تحضره؟</h2>
+<img src="img/hala/soda-five.webp" srcset="img/hala/soda-five.webp 1300w,img/hala/soda-five-l.webp 2400w" sizes="(max-width:820px) 112vw,(max-aspect-ratio:1/1) 100vw,105vh" width="1800" height="1500" alt="صانعة المياه الغازية من هلا بخمس ألوان" loading="lazy">
+<h2 data-hl="كهرباء">مي غازي بدون كهرباء</h2>
 <ol>
-<li><h3>اختار المي</h3><p>مي بارد عادي، أو غازي إذا تريد فقاعات.</p></li>
-<li><h3>ضيف المركز</h3><p>صب الكمية المحددة على القنينة، وعدلها على ذوقك.</p></li>
-<li><h3>اخلط وقدّم</h3><p>حركه زين وصار جاهز.</p></li>
+<li><h3>عبّي القنينة</h3><p>مي عادي، وإذا بارد أحسن.</p></li>
+<li><h3>اكبس الزر</h3><p>الغاز ينزل بالمي ويصير صودا.</p></li>
+<li><h3>ضيف نكهة</h3><p>كمّلها ويا <a href="asari.html" data-go="asari">مركز عصاري</a>، بتسع نكهات.</p></li>
 </ol>
 </div>
+</section>
+<section class="products soda-shop">
+<header><p>صانعة المي الغازي</p><h2>الجهاز، والغاز، وخدمة التبديل.</h2></header>
+<div class="swap" id="swap">
+<div class="swap-stage" aria-hidden="true">
+<div class="swap-side in"><span class="pill">استلم المعبّاية</span><div class="swap-g" id="swapIn"></div></div>
+<div class="swap-side out"><span class="pill">سلّم الفارغة</span><div class="swap-g" id="swapOut"></div></div>
+<span class="swap-ic"><svg viewBox="0 0 24 24"><path d="M20 8H4m4-4L4 8l4 4M4 16h16m-4-4 4 4-4 4"/></svg></span>
+</div>
+<div class="swap-txt">
+<h3>خلص الغاز؟ بدّلها.</h3>
+<p>سلّمنا القنينة الفارغة، واستلم مكانها وحدة معبّاية ومختومة. كل قنينة تكفي لحد 60 لتر.</p>
+<div class="sizes" id="swapN" role="group" aria-label="عدد القناني"></div>
+<div class="swap-price"><strong id="swapPrice"></strong><span id="swapEach"></span><em id="swapSave"></em></div>
+<button type="button" class="btn" id="swapAdd">أضف التبديل للسلة</button>
+<ul><li>غاز غذائي بنقاوة <bdi dir="ltr">+99.9%</bdi></li><li>ختم أمان على كل قنينة</li><li>تعبئة 425 غرام</li></ul>
+</div>
+</div>
+<div class="grid five" id="gridSoda"></div>
 </section>
 <section class="faq" id="faq">
 <header><h2>أجوبة سريعة</h2></header>
 <div>
-<details><summary>شنو هو عصاري؟</summary><p>مركز فاكهة تحضر بيه مشروبات الفواكه بالبيت. تخلطه ويا المي ويصير جاهز.</p></details>
-<details><summary>شكد يكفي؟</summary><p>القنينة حجمها 500 مل، وتكفي لتحضير لحد 12 لتر من المشروب.</p></details>
-<details><summary>أكدر أستخدمه ويا المي الغازي؟</summary><p>إي، يناسب المي الغازي والمي العادي.</p></details>
-<details><summary>شكد بيه فاكهة؟</summary><p>60% فاكهة طبيعية، والكولا 50% حسب المكتوب على القنينة.</p></details>
-<details><summary>شنو عن السكر؟</summary><p>سكر الفركتوز بيه أقل بنسبة 75%.</p></details>
-<details><summary>وين ينصنع؟</summary><p>مصنّع في أوروبا.</p></details>
-<details><summary>شنو النكهات الموجودة؟</summary><p>الليمون، الكولا، الإسكنجبيل، الكشمش الأسود، المانجو، الكرز، العنب، توت العليق، والخوخ.</p></details>
+<details><summary>شكد تبقى المطارة باردة؟</summary><p>لحد 24 ساعة، بفضل الستانلس المزدوج والعزل الفراغي.</p></details>
+<details><summary>شنو الفرق بين الترمز والمطارة؟</summary><p>المطارة للبارد. الترمز للحار، ويحافظ على السخونة لحد 10 ساعات.</p></details>
+<details><summary>المحبوب والمك يحافظون على الحار؟</summary><p>المحبوب لحد 6 ساعات والمك لحد 3 ساعات. الاثنين رفيق يومي، مو ترمز.</p></details>
+<details><summary>أكدر أبدل قطعة وحدة؟</summary><p>إي، الأغطية والقواعد تنباع لوحدها، وبألوان مختلفة.</p></details>
+<details><summary>صانعة المي الغازي تحتاج كهرباء؟</summary><p>لا، ولا بطارية. تجي وياها قنينة غاز معبّاية وجاهزة.</p></details>
+<details><summary>إذا خلص الغاز؟</summary><p>خدمة التبديل بـ8,000 د.ع. سلّمنا القنينة الفارغة، ونسلمك وحدة معبّاية تكفي لحد 60 لتر. <a href="#swap">بدّل هسه</a></p></details>
+<details><summary>أكو ضمان؟</summary><p>سنة كاملة ضد أي خلل مصنعي على المطارات والترمز والمك والمحبوب.</p></details>
 </div>
 </section>
 </main>
 <footer>
 <div class="cols">
-<div><h3>المتجر</h3><a href="#products">كل النكهات</a><button type="button" data-open-cart>السلة</button></div>
-<div><h3>المساعدة</h3><a href="#how">التحضير</a><a href="#faq">الأسئلة</a></div>
-<div><h3>هلا</h3><a href="hala.html" data-go="hala">المطارات وباقي المنتجات</a></div>
+<div><h3>المتجر</h3><a href="#products">كل المنتجات</a><a href="#parts">الاكسسوارات</a><button type="button" data-open-cart>السلة</button></div>
+<div><h3>المساعدة</h3><a href="#soda">المي الغازي</a><a href="#faq">الأسئلة</a></div>
+<div><h3>عصاري</h3><a href="asari.html" data-go="asari">مركز الفاكهة</a></div>
 </div>
-<div class="mark" id="mark" role="img" aria-label="عصاري"></div>
-<small>© 2026 عصاري <button type="button" id="motionBtn"></button></small>
+<div class="mark" id="mark" role="img" aria-label="هلا"></div>
+<small>© 2026 هلا، صناعات صديقة للبيئة <button type="button" id="motionBtn"></button></small>
 </footer>
-<button class="lucky" id="lucky" type="button"><span>محتار؟ جرب حظك</span><img src="img/s/lemon.webp" alt=""></button>
 <dialog id="cart" aria-labelledby="cartT">
 <div class="cart-head"><h2 id="cartT">سلتك</h2><button type="button" id="closeCart">سد</button></div>
 <ul id="cartList"></ul>
 <div class="cart-foot"><div class="sums"><p><span>المنتجات</span><span id="cartSub"></span></p><p><span>التوصيل لكل المحافظات</span><span id="cartDel"></span></p><p><span>الدفع</span><span>عند الاستلام</span></p><p><span>المجموع</span><b id="cartTotal"></b></p></div></div>
 </dialog>
-<script src="three.min.js"></script><script src="a.js?v=db615120"></script>
+<script src="three.min.js"></script><script src="h.js?v=7c4af991"></script>
 </body>
 </html>
